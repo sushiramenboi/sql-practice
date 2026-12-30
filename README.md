@@ -1,41 +1,11 @@
-# SQL and Data Management Learning Journey
+# SQL practice
 
-This repository is my personal SQL exploration through a textbook-style tutorial.
-I am learning chapter by chapter, writing examples, and documenting what I understand in my own words.
+I'm working through a SQL textbook. These are my notes and the queries I've tried, organized by chapter.
 
-## Learning Map
+1. [Basic queries and a Python example](01_introduction/)
+2. [Tables, data types, keys and constraints](02_database_management/)
+3. [Joins, aggregate functions and views](03_complex_queries/)
+4. [Relationships and normalization](04_Database_Design/)
+5. [Table storage and indexes](05_Indexes/)
 
-- `01_introduction/`
-  - First steps with SQL basics and a simple Python query example.
-
-- `02_database_management/`
-  - Core SQL operations: data types, DDL/DML/DQL, keys, constraints, and referential integrity.
-
-- `03_complex_queries/`
-  - Intermediate query work: filtering logic, NULL rules, operators, functions, aggregates, joins, and views.
-
-- `04_Database_Design/`
-  - Database design concepts from the textbook: ER modeling, cardinality, strong/weak entities, subtype/supertype, and normalization.
-
-- `05_Indexes/`
-  - Notes and practice on table structures and indexing fundamentals.
-
-## What This Repo Is
-
-- A textbook tutorial notebook in repository form
-- My hands-on SQL practice space
-- A running log of what I learned as I move through each module
-
-## How I Use This Repo
-
-- I follow topics in order, like textbook chapters
-- Each major topic/module gets its own folder
-- I keep both practice SQL files and concept notes
-- I rewrite ideas in plain language so I can actually retain them
-
-## Safety Habit While Practicing SQL
-
-- I test rows with `SELECT` first before running `UPDATE`, `DELETE`, or `DROP`
-- For risky changes, I use transactions
-- `ROLLBACK` undoes changes in an open transaction
-- `COMMIT` saves changes permanently
+I run a `SELECT` first to see which rows an `UPDATE` or `DELETE` will affect. If you're trying the [examples from chapter 2](02_database_management/04_inserting_updating_default_delete.sql), use a practice database. The last `DELETE` clears the whole table.
